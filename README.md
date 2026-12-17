@@ -134,15 +134,6 @@ A condo management system that replaces WhatsApp groups and manual spreadsheets 
 
 ---
 
-## 🎓 Education and certification
-
-- **Bachelor of Engineering**, Pontifícia Universidade Católica do Paraná (PUCPR), 2024-2028
-- **Google:** Inteligência Artificial e Produtividade
-
-🌎 **Languages:** Portuguese (native), English (professional working proficiency)
-
----
-
 ## 💬 Let's talk
 
 I'm always glad to talk about integration, backend, and full stack work, or to compare notes on a project.
