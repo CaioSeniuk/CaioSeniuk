@@ -23,6 +23,54 @@ What I enjoy working on:
 
 ---
 
+## 🚧 Selected projects
+
+### [SkillProof](https://github.com/ProgramadoresSemPatria/SkillProof)
+
+Tech certification with AI, built with a team at the **Borderless Hackathon 2026/2**. A résumé is a claim, a SkillProof certificate is evidence. Candidates go through three stages:
+
+1. **Theory:** 15 randomized questions, timed on the server.
+2. **Code challenge:** three steps in the candidate's own GitHub repository, graded only by tests running on GitHub Actions.
+3. **Oral defense with AI:** Claude reads the code the candidate wrote and asks about it, so someone who didn't write it can't explain it.
+
+Passing earns a signed (Ed25519) certificate with a QR code and a public verification page that employers can check without an account.
+
+`Next.js` `NestJS` `Prisma` `PostgreSQL` `FastAPI` `Claude API` `Azure Container Apps`
+
+---
+
+### [CoderType](https://github.com/CaioSeniuk/CoderType)
+
+A personal project built for my own studies, and one I'm glad to share. You practice typing code by assembling a real project step by step, with no database and no time limit. Pasting is blocked, each step only advances when the typed code is correct, and at the end you can download the finished project as a ZIP. Lessons are plain YAML plus real files, so adding a new challenge doesn't need code changes.
+
+`Angular` `TypeScript` `Node.js` `Docker Compose`
+
+---
+
+### [PayFlow](https://github.com/CaioSeniuk/PayFlow)
+
+A college group project where we designed a payments system as **microservices**, applying architectural principles and strategy: Backend for Frontend, a separate database per service, containers deployed on **Azure**, Azure Functions, an API gateway, and message triggers with Azure Service Bus. The main repository is where the other parts grew from.
+
+Related repositories:
+
+- [payflow-bff](https://github.com/g-celente/payflow-bff): Backend for Frontend
+- [payflow-frontend](https://github.com/g-celente/payflow-frontend): microfrontend
+- [payflow-functions](https://github.com/g-celente/payflow-functions): Azure Functions
+- [payflow-merchant-service](https://github.com/g-celente/payflow-merchant-service): merchants microservice (Java)
+- [payflow-payment-service](https://github.com/g-celente/payflow-payment-service): payments microservice (Java)
+
+`Java 21` `Spring Boot` `MongoDB Atlas` `TypeScript` `Azure` `Docker`
+
+---
+
+### [CondoFlow](https://github.com/CaioSeniuk/CondoFlow)
+
+A condo management system that replaces WhatsApp groups and manual spreadsheets with one place for announcements, package tracking, visitor authorization by QR code, maintenance tickets, and conflict-free reservations of common areas. This is where I got hands-on with TypeScript and learned the full stack in one language: NestJS with Prisma and PostgreSQL on the backend, Next.js on the front, JWT auth, Zod validation, Swagger docs, Docker, and CI on GitHub Actions. It also applies GoF design patterns such as Chain of Responsibility and Template Method.
+
+`NestJS` `Next.js` `Prisma` `PostgreSQL` `Docker`
+
+---
+
 ## 🚀 Highlights
 
 💼 **Volvo Group:** building async integrations between enterprise systems, with dead-letter queues, transaction rollback, and event monitoring for traceable message processing.
@@ -83,56 +131,6 @@ Architecture and control algorithms for the dosing product. Irrigation data inte
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-
----
-
-## 🚧 Selected projects
-
-### [SkillProof](https://github.com/ProgramadoresSemPatria/SkillProof)
-
-Tech certification with AI, built with a team at the **Borderless Hackathon 2026/2**. A résumé is a claim, a SkillProof certificate is evidence. Candidates go through three stages:
-
-1. **Theory:** 15 randomized questions, timed on the server.
-2. **Code challenge:** three steps in the candidate's own GitHub repository, graded only by tests running on GitHub Actions.
-3. **Oral defense with AI:** Claude reads the code the candidate wrote and asks about it, so someone who didn't write it can't explain it.
-
-Passing earns a signed (Ed25519) certificate with a QR code and a public verification page that employers can check without an account.
-
-`Next.js` `NestJS` `Prisma` `PostgreSQL` `FastAPI` `Claude API` `Azure Container Apps`
-
----
-
-### [CoderType](https://github.com/CaioSeniuk/CoderType)
-
-A personal project built for my own studies, and one I'm glad to share. You practice typing code by assembling a real project step by step, with no database and no time limit. Pasting is blocked, each step only advances when the typed code is correct, and at the end you can download the finished project as a ZIP. Lessons are plain YAML plus real files, so adding a new challenge doesn't need code changes.
-
-`Angular` `TypeScript` `Node.js` `Docker Compose`
-
----
-
-### [PayFlow](https://github.com/CaioSeniuk/PayFlow)
-
-A college group project where we designed a payments system as **microservices**, applying architectural principles and strategy: Backend for Frontend, a separate database per service, containers deployed on **Azure**, Azure Functions, an API gateway, and message triggers with Azure Service Bus. The main repository is where the other parts grew from.
-
-Related repositories:
-
-- [payflow-bff](https://github.com/g-celente/payflow-bff): Backend for Frontend
-- [payflow-frontend](https://github.com/g-celente/payflow-frontend): microfrontend
-- [payflow-functions](https://github.com/g-celente/payflow-functions): Azure Functions
-- [payflow-merchant-service](https://github.com/g-celente/payflow-merchant-service): merchants microservice (Java)
-- [payflow-payment-service](https://github.com/g-celente/payflow-payment-service): payments microservice (Java)
-
-`Java 21` `Spring Boot` `MongoDB Atlas` `TypeScript` `Azure` `Docker`
-
----
-
-### [CondoFlow](https://github.com/CaioSeniuk/CondoFlow)
-
-A condo management system that replaces WhatsApp groups and manual spreadsheets with one place for announcements, package tracking, visitor authorization by QR code, maintenance tickets, and conflict-free reservations of common areas. This is where I got hands-on with TypeScript and learned the full stack in one language: NestJS with Prisma and PostgreSQL on the backend, Next.js on the front, JWT auth, Zod validation, Swagger docs, Docker, and CI on GitHub Actions. It also applies GoF design patterns such as Chain of Responsibility and Template Method.
-
-`NestJS` `Next.js` `Prisma` `PostgreSQL` `Docker`
-
----
 
 ## 💬 Let's talk
 
